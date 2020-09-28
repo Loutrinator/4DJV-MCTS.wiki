@@ -9,5 +9,5 @@ Below, the list of actions a player can perform.
   * move left
   * move right
   * jump 
-  * crouch
+  * crouch ( if the player didn't have a sword, he pick up a new one)
  
